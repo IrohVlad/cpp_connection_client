@@ -1,4 +1,6 @@
-out
 .vs
-libs
-imgui
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
